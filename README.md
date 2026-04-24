@@ -17,7 +17,7 @@ A large-scale, cleaned and annotated speech dataset covering **Hindi**, **Hingli
 | Stat | Value |
 |------|-------|
 | Total clips | **815,171** |
-| Total duration | **~2,500 hours** |
+| Total duration | **~2,264 hours** |
 | Unique speakers | **6,304** |
 | Raw audio size | **~237 GB** |
 | Languages | Hindi · Hinglish · Indian English |
